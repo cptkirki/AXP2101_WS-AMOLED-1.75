@@ -12,7 +12,7 @@ Custom ESPHome external component for the AXP2101 PMU (Waveshare WS-S3-AMOLED-1.
 external_components:
   - source:
       type: git
-      url: https://github.com/cptkirki/esphome-axp2101
+      url: https://github.com/cptkirki/AXP2101_WS-AMOLED-1.75
       ref: v1.0.0
     components: [axp2101]
 ```
@@ -30,7 +30,7 @@ axp2101:
 
 ## Release Workflow
 
-1. Create a GitHub repository, e.g. `cptkirki/esphome-axp2101`.
+1. Create a GitHub repository, e.g. `cptkirki/AXP2101_WS-AMOLED-1.75`.
 2. Push this folder as repository root.
 3. Create and push a tag, e.g. `v1.0.0`.
 4. In project YAML, pin `external_components.source.ref` to the release tag.
