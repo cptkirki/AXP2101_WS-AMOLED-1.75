@@ -28,13 +28,6 @@ axp2101:
   update_interval: 1100ms
 ```
 
-## Release Workflow
-
-1. Create a GitHub repository, e.g. `cptkirki/AXP2101_WS-AMOLED-1.75`.
-2. Push this folder as repository root.
-3. Create and push a tag, e.g. `v1.0.0`.
-4. In project YAML, pin `external_components.source.ref` to the release tag.
-
 ## Notes
 
 - This component is intended to be consumed via ESPHome `external_components`.
